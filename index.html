@@ -1,0 +1,179 @@
+index2
+
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>aNGRYhonG | Official Links</title>
+  <style>
+    :root {
+      --card-bg: rgba(45, 34, 62, 0.92);
+      --card-border: rgba(255, 255, 255, 0.08);
+      --text-main: #f5f3f7;
+      --text-sub: #c6bfd0;
+      --btn-sponsor: linear-gradient(90deg, #e39b6d 0%, #d4826a 100%);
+      --btn-youtube: linear-gradient(90deg, #d67e7e 0%, #c66b85 100%);
+      --btn-discord: linear-gradient(90deg, #a796e8 0%, #8e82df 100%);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      min-height: 100vh;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans KR", sans-serif;
+      color: var(--text-main);
+      background:
+        radial-gradient(circle at 20% 15%, rgba(168, 88, 92, 0.55), transparent 50%),
+        radial-gradient(circle at 80% 85%, rgba(86, 54, 88, 0.65), transparent 55%),
+        linear-gradient(145deg, #7f474d 0%, #58384c 52%, #3a2d47 100%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 40px 18px;
+      gap: 24px;
+    }
+
+    .card {
+      width: 100%;
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 20px;
+      box-shadow: 0 20px 45px rgba(15, 10, 22, 0.45);
+      backdrop-filter: blur(8px);
+    }
+
+    .header-card {
+      max-width: 420px;
+      padding: 34px 24px;
+      text-align: center;
+    }
+
+    .header-card h1 {
+      font-size: 2rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      margin-bottom: 10px;
+    }
+
+    .header-card p {
+      font-size: 0.92rem;
+      color: var(--text-sub);
+    }
+
+    .main-card {
+      max-width: 420px;
+      padding: 38px 30px;
+      text-align: center;
+    }
+
+    .main-card h2 {
+      font-size: 1.55rem;
+      font-weight: 700;
+      margin-bottom: 14px;
+    }
+
+    .bio {
+      font-size: 0.9rem;
+      line-height: 1.6;
+      color: var(--text-sub);
+      margin-bottom: 28px;
+    }
+
+    .link-list {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .link-btn {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      width: 100%;
+      padding: 15px 22px;
+      border-radius: 999px;
+      text-decoration: none;
+      color: #ffffff;
+      font-size: 0.96rem;
+      font-weight: 600;
+      transition: transform 0.16s ease, filter 0.16s ease, box-shadow 0.16s ease;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.22);
+    }
+
+    .link-btn:hover {
+      transform: translateY(-2px);
+      filter: brightness(1.05);
+      box-shadow: 0 12px 24px rgba(0, 0, 0, 0.3);
+    }
+
+    .link-btn:active {
+      transform: translateY(0);
+    }
+
+    .btn-sponsor {
+      background: var(--btn-sponsor);
+    }
+
+    .btn-youtube {
+      background: var(--btn-youtube);
+    }
+
+    .btn-discord {
+      background: var(--btn-discord);
+    }
+
+    .arrow {
+      font-size: 1.1rem;
+      line-height: 1;
+    }
+
+    @media (max-width: 460px) {
+      .main-card {
+        padding: 30px 20px;
+      }
+      .header-card h1 {
+        font-size: 1.7rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="card header-card">
+    <h1>aNGRYhonG</h1>
+    <p>!어서오세요!</p>
+  </header>
+
+  <main class="card main-card">
+    <h2>aNGRYhonG</h2>
+    <p class="bio">
+      CS2 하이라이트, 쇼츠, 공식 채널과 커뮤니티 링크를 한곳에 모았습니다.
+    </p>
+
+    <nav class="link-list" aria-label="공식 링크">
+      <!-- 스폰서 / 외부 이동 URL을 아래 href에 넣으세요 -->
+      <a class="link-btn btn-sponsor" href="https://example.com" target="_blank" rel="noopener noreferrer">
+        <span>Official Sponsor Link</span>
+        <span class="arrow">→</span>
+      </a>
+
+      <!-- 유튜브 채널 URL을 아래 href에 넣으세요 -->
+      <a class="link-btn btn-youtube" href="https://www.youtube.com/@aNGRYhonG-Hong" target="_blank" rel="noopener noreferrer">
+        <span>Youtube</span>
+        <span class="arrow">→</span>
+      </a>
+
+      <!-- 디스코드 초대 링크 URL을 아래 href에 넣으세요 -->
+      <a class="link-btn btn-discord" href="https://discord.gg/" target="_blank" rel="noopener noreferrer">
+        <span>Discord</span>
+        <span class="arrow">→</span>
+      </a>
+    </nav>
+  </main>
+</body>
+</html>
