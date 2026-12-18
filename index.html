@@ -97,4 +97,78 @@
       padding: 15px 22px;
       border-radius: 999px;
       text-decoration: none;
-      color: #ffffff
+      color: #ffffff;
+      font-size: 0.96rem;
+      font-weight: 600;
+      transition: transform 0.16s ease, filter 0.16s ease, box-shadow 0.16s ease;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.22);
+    }
+
+    .link-btn:hover {
+      transform: translateY(-2px);
+      filter: brightness(1.05);
+      box-shadow: 0 12px 24px rgba(0, 0, 0, 0.3);
+    }
+
+    .link-btn:active {
+      transform: translateY(0);
+    }
+
+    .btn-sponsor {
+      background: var(--btn-sponsor);
+    }
+
+    .btn-youtube {
+      background: var(--btn-youtube);
+    }
+
+    .btn-discord {
+      background: var(--btn-discord);
+    }
+
+    .arrow {
+      font-size: 1.1rem;
+      line-height: 1;
+    }
+
+    @media (max-width: 460px) {
+      .main-card {
+        padding: 30px 20px;
+      }
+      .header-card h1 {
+        font-size: 1.7rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="card header-card">
+    <h1>aNGRYhonG</h1>
+    <p>!어서오세요!</p>
+  </header>
+
+  <main class="card main-card">
+    <h2>aNGRYhonG</h2>
+    <p class="bio">
+      CS2 하이라이트, 쇼츠, 공식 채널과 커뮤니티 링크를 한곳에 모았습니다.
+    </p>
+
+    <nav class="link-list" aria-label="공식 링크">
+      <a class="link-btn btn-sponsor" href="https://angryhong.pages.dev/" target="_blank" rel="noopener noreferrer">
+        <span>Farmskins ( Official Sponsor 🔥 )</span>
+        <span class="arrow">→</span>
+      </a>
+
+      <a class="link-btn btn-youtube" href="https://www.youtube.com/@aNGRYhonG-Hong" target="_blank" rel="noopener noreferrer">
+        <span>Youtube</span>
+        <span class="arrow">→</span>
+      </a>
+
+      <a class="link-btn btn-discord" href="https://discord.gg/" target="_blank" rel="noopener noreferrer">
+        <span>Discord</span>
+        <span class="arrow">→</span>
+      </a>
+    </nav>
+  </main>
+</body>
+</html>
